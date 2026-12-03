@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d0b">
+  <meta name="description" content="VOLT DETAIL — детейлинг, автомойка, полировка и защита кузова в Краснодаре. Запись онлайн.">
+  <title>VOLT DETAIL — детейлинг и автомойка в Краснодаре</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { volt: { black: '#090d0b', panel: '#111916', panel2: '#18211d', lime: '#c7ff3d', muted: '#9aa79f' } },
+        fontFamily: { sans: ['Manrope', 'Arial', 'sans-serif'] },
+        boxShadow: { neon: '0 0 34px rgba(199,255,61,.18)' }
+      }}
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html{scroll-behavior:smooth} body{font-family:Manrope,Arial,sans-serif;background:#090d0b;color:#f8faf9}
+    ::selection{background:#c7ff3d;color:#090d0b}
+    .hero-bg{background-image:linear-gradient(90deg,rgba(9,13,11,.97) 0%,rgba(9,13,11,.78) 43%,rgba(9,13,11,.22) 100%),linear-gradient(0deg,#090d0b 0%,transparent 42%),url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2200&q=88');background-position:center;background-size:cover}
+    .grid-bg{background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,black,transparent 90%)}
+    .photo{transition:transform .7s cubic-bezier(.2,.8,.2,1)} .service-card:hover .photo{transform:scale(1.055)}
+    .modal-backdrop{background:rgba(0,0,0,.78);backdrop-filter:blur(12px)}
+    .no-scroll{overflow:hidden}
+    .lime-rule{background:linear-gradient(90deg,#c7ff3d,rgba(199,255,61,0))}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+  </style>
+</head>
+<body class="overflow-x-hidden antialiased">
+  <!-- Header -->
+  <header class="fixed inset-x-0 top-0 z-40 border-b border-white/10 bg-volt-black/85 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+      <a href="#home" class="flex items-center gap-3" aria-label="VOLT DETAIL — на главную">
+        <span class="grid h-10 w-10 place-items-center rounded-xl bg-volt-lime text-lg font-black text-volt-black shadow-neon">V</span>
+        <span class="leading-tight"><b class="block text-lg tracking-[.13em]">VOLT<span class="text-volt-lime">.</span></b><small class="block text-[9px] font-bold tracking-[.34em] text-white/45">DETAIL STUDIO</small></span>
+      </a>
+      <nav class="hidden items-center gap-8 text-sm font-semibold text-white/65 md:flex">
+        <a class="hover:text-volt-lime" href="#services">Услуги</a><a class="hover:text-volt-lime" href="#about">О студии</a><a class="hover:text-volt-lime" href="#reviews">Отзывы</a><a class="hover:text-volt-lime" href="#contacts">Контакты</a>
+      </nav>
+      <div class="hidden items-center gap-5 md:flex">
+        <a href="tel:+79000000000" class="text-sm font-bold hover:text-volt-lime">+7 (900) 000-00-00</a>
+        <button data-open-modal class="rounded-full bg-volt-lime px-5 py-3 text-xs font-extrabold uppercase tracking-wider text-volt-black transition hover:scale-[1.03] hover:shadow-neon">Записаться</button>
+      </div>
+      <button id="menuButton" class="grid h-10 w-10 place-items-center rounded-xl border border-white/15 md:hidden" aria-label="Открыть меню" aria-expanded="false">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden border-t border-white/10 bg-volt-black px-5 py-5 md:hidden">
+      <nav class="flex flex-col gap-4 text-sm font-semibold text-white/75"><a href="#services">Услуги</a><a href="#about">О студии</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a><button data-open-modal class="mt-2 rounded-full bg-volt-lime px-5 py-3 font-extrabold uppercase tracking-wider text-volt-black">Записаться</button></nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="hero-bg relative flex min-h-[760px] items-center overflow-hidden pt-24 md:min-h-[850px]">
+      <div class="grid-bg pointer-events-none absolute inset-0 opacity-50"></div><div class="absolute -right-20 top-28 h-80 w-80 rounded-full bg-volt-lime/10 blur-[120px]"></div>
+      <div class="relative mx-auto grid w-full max-w-7xl items-center px-5 pb-24 pt-16 lg:grid-cols-[1.1fr_.9fr] lg:px-8">
+        <div class="max-w-3xl">
+          <div class="mb-7 inline-flex items-center gap-3 rounded-full border border-volt-lime/30 bg-black/35 px-4 py-2 text-[10px] font-extrabold uppercase tracking-[.22em] text-volt-lime backdrop-blur"><span class="h-2 w-2 animate-pulse rounded-full bg-volt-lime shadow-[0_0_12px_#c7ff3d]"></span>Детейлинг-студия · Краснодар</div>
+          <h1 class="text-5xl font-extrabold leading-[.99] tracking-[-.055em] sm:text-6xl lg:text-7xl xl:text-[86px]">БЛЕСК,<br>КОТОРЫЙ<br><span class="text-volt-lime">ЗАМЕЧАЮТ.</span></h1>
+          <p class="mt-8 max-w-xl text-base leading-8 text-white/65 sm:text-lg">Профессиональная автомойка и детейлинг с вниманием к каждой детали. Вернём автомобилю ухоженный вид и поможем защитить его от повседневных воздействий.</p>
+          <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+            <button data-open-modal class="group inline-flex items-center justify-center gap-4 rounded-full bg-volt-lime px-8 py-5 text-xs font-black uppercase tracking-[.15em] text-volt-black transition hover:-translate-y-1 hover:shadow-neon">Записаться на услугу <span class="text-lg transition group-hover:translate-x-1">↗</span></button>
+            <a href="#services" class="inline-flex items-center justify-center rounded-full border border-white/25 px-8 py-5 text-xs font-extrabold uppercase tracking-[.15em] text-white transition hover:border-volt-lime hover:text-volt-lime">Смотреть услуги</a>
+          </div>
+          <div class="mt-14 grid max-w-lg grid-cols-3 gap-5 border-t border-white/15 pt-7">
+            <div><div class="text-2xl font-extrabold text-volt-lime">01<span class="text-white/40">.</span></div><div class="mt-1 text-[10px] uppercase tracking-wider text-white/45">Внимание к деталям</div></div>
+            <div><div class="text-2xl font-extrabold text-volt-lime">02<span class="text-white/40">.</span></div><div class="mt-1 text-[10px] uppercase tracking-wider text-white/45">Проверенные составы</div></div>
+            <div><div class="text-2xl font-extrabold text-volt-lime">03<span class="text-white/40">.</span></div><div class="mt-1 text-[10px] uppercase tracking-wider text-white/45">Работа по записи</div></div>
+          </div>
+        </div>
+        <div class="hidden lg:block"><div class="ml-auto mt-64 max-w-[280px] border-l border-volt-lime/70 bg-black/35 py-4 pl-5 backdrop-blur-sm"><div class="text-[10px] font-bold uppercase tracking-[.25em] text-volt-lime">VOLT standard</div><p class="mt-2 text-sm leading-6 text-white/75">Не просто чистота. Уход, который видно в отражении.</p></div></div>
+      </div>
+      <div class="absolute bottom-0 left-0 right-0 h-px lime-rule"></div>
+    </section>
+
+    <!-- About / advantages -->
+    <section id="about" class="relative overflow-hidden py-20 sm:py-28">
+      <div class="absolute -left-40 top-20 h-80 w-80 rounded-full bg-volt-lime/5 blur-[100px]"></div>
+      <div class="relative mx-auto grid max-w-7xl gap-14 px-5 lg:grid-cols-[.8fr_1.2fr] lg:px-8">
+        <div><p class="text-xs font-extrabold uppercase tracking-[.28em] text-volt-lime">01 / Подход VOLT</p><h2 class="mt-6 text-4xl font-extrabold leading-tight tracking-[-.04em] sm:text-5xl">УХОД, КОТОРЫЙ<br><span class="text-white/35">РАБОТАЕТ</span></h2><p class="mt-6 max-w-md text-sm leading-7 text-white/55">Подбираем процедуру под состояние автомобиля, тип покрытия и ваши задачи. До начала работ согласуем объём и стоимость — без неожиданных доплат.</p><a href="#contacts" class="mt-8 inline-flex items-center gap-3 text-xs font-extrabold uppercase tracking-widest text-volt-lime hover:text-white">Связаться со студией <span>↗</span></a></div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <article class="rounded-2xl border border-white/10 bg-volt-panel p-7 transition hover:border-volt-lime/40"><div class="mb-8 grid h-12 w-12 place-items-center rounded-xl bg-volt-lime/10 text-2xl text-volt-lime">✳</div><h3 class="text-lg font-extrabold">Аккуратная работа</h3><p class="mt-3 text-sm leading-6 text-white/50">Соблюдаем технологию и используем подходящие материалы для каждой поверхности.</p></article>
+          <article class="rounded-2xl border border-white/10 bg-volt-panel p-7 transition hover:border-volt-lime/40"><div class="mb-8 grid h-12 w-12 place-items-center rounded-xl bg-volt-lime/10 text-2xl text-volt-lime">◈</div><h3 class="text-lg font-extrabold">Честная смета</h3><p class="mt-3 text-sm leading-6 text-white/50">Сначала осмотр и согласование работ, затем — выполнение выбранной услуги.</p></article>
+          <article class="rounded-2xl border border-white/10 bg-volt-panel p-7 transition hover:border-volt-lime/40"><div class="mb-8 grid h-12 w-12 place-items-center rounded-xl bg-volt-lime/10 text-2xl text-volt-lime">⌁</div><h3 class="text-lg font-extrabold">Комфортная запись</h3><p class="mt-3 text-sm leading-6 text-white/50">Поможем подобрать удобное время и заранее расскажем, как подготовить автомобиль.</p></article>
+          <article class="rounded-2xl border border-white/10 bg-volt-panel p-7 transition hover:border-volt-lime/40"><div class="mb-8 grid h-12 w-12 place-items-center rounded-xl bg-volt-lime/10 text-2xl text-volt-lime">↗</div><h3 class="text-lg font-extrabold">Результат под задачу</h3><p class="mt-3 text-sm leading-6 text-white/50">От регулярной мойки до комплексного ухода за кузовом и салоном.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="bg-[#0d1310] py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="flex flex-col justify-between gap-6 sm:flex-row sm:items-end"><div><p class="text-xs font-extrabold uppercase tracking-[.28em] text-volt-lime">02 / Прайс-лист</p><h2 class="mt-5 text-4xl font-extrabold tracking-[-.04em] sm:text-5xl">ВЫБЕРИ СВОЙ<br class="sm:hidden"> <span class="text-white/35">УРОВЕНЬ УХОДА</span></h2></div><p class="max-w-sm text-sm leading-6 text-white/45">Стоимость зависит от класса, размера и состояния автомобиля. Точную цену подтвердим после уточнения деталей.</p></div>
+        <div class="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+          <article class="service-card group overflow-hidden rounded-2xl border border-white/10 bg-volt-panel transition hover:-translate-y-1 hover:border-volt-lime/40"><div class="h-48 overflow-hidden"><img class="photo h-full w-full object-cover" src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=900&q=85" alt="Профессиональная мойка автомобиля" loading="lazy"></div><div class="p-6"><div class="text-[10px] font-extrabold uppercase tracking-[.2em] text-volt-lime">01 / Clean</div><h3 class="mt-3 text-xl font-extrabold">Детейлинг-мойка</h3><p class="mt-3 min-h-[72px] text-sm leading-6 text-white/50">Бережная очистка кузова, дисков и труднодоступных зон.</p><div class="mt-6 flex items-end justify-between"><div><span class="text-xs text-white/35">от</span><div class="text-2xl font-extrabold">2 500 ₽</div></div><button data-service="Детейлинг-мойка" data-open-modal class="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-xl transition hover:border-volt-lime hover:bg-volt-lime hover:text-volt-black" aria-label="Записаться на детейлинг-мойку">↗</button></div></div></article>
+          <article class="service-card group overflow-hidden rounded-2xl border border-white/10 bg-volt-panel transition hover:-translate-y-1 hover:border-volt-lime/40"><div class="h-48 overflow-hidden"><img class="photo h-full w-full object-cover" src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=85" alt="Интерьер автомобиля" loading="lazy"></div><div class="p-6"><div class="text-[10px] font-extrabold uppercase tracking-[.2em] text-volt-lime">02 / Interior</div><h3 class="mt-3 text-xl font-extrabold">Химчистка салона</h3><p class="mt-3 min-h-[72px] text-sm leading-6 text-white/50">Глубокая очистка обивки, ковров и пластиковых элементов.</p><div class="mt-6 flex items-end justify-between"><div><span class="text-xs text-white/35">от</span><div class="text-2xl font-extrabold">6 900 ₽</div></div><button data-service="Химчистка салона" data-open-modal class="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-xl transition hover:border-volt-lime hover:bg-volt-lime hover:text-volt-black" aria-label="Записаться на химчистку">↗</button></div></div></article>
+          <article class="service-card group overflow-hidden rounded-2xl border border-white/10 bg-volt-panel transition hover:-translate-y-1 hover:border-volt-lime/40"><div class="h-48 overflow-hidden"><img class="photo h-full w-full object-cover" src="https://images.unsplash.com/photo-1632823471565-1ecdf5c6e5c8?auto=format&fit=crop&w=900&q=85" alt="Полировка кузова автомобиля" loading="lazy"></div><div class="p-6"><div class="text-[10px] font-extrabold uppercase tracking-[.2em] text-volt-lime">03 / Gloss</div><h3 class="mt-3 text-xl font-extrabold">Полировка кузова</h3><p class="mt-3 min-h-[72px] text-sm leading-6 text-white/50">Восстановление блеска и визуальное обновление лакокрасочного покрытия.</p><div class="mt-6 flex items-end justify-between"><div><span class="text-xs text-white/35">от</span><div class="text-2xl font-extrabold">9 900 ₽</div></div><button data-service="Полировка кузова" data-open-modal class="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-xl transition hover:border-volt-lime hover:bg-volt-lime hover:text-volt-black" aria-label="Записаться на полировку">↗</button></div></div></article>
+          <article class="service-card group overflow-hidden rounded-2xl border border-white/10 bg-volt-panel transition hover:-translate-y-1 hover:border-volt-lime/40"><div class="h-48 overflow-hidden"><img class="photo h-full w-full object-cover" src="https://images.unsplash.com/photo-1605515298946-d062f2e9da53?auto=format&fit=crop&w=900&q=85" alt="Защитная обработка автомобиля" loading="lazy"></div><div class="p-6"><div class="text-[10px] font-extrabold uppercase tracking-[.2em] text-volt-lime">04 / Protect</div><h3 class="mt-3 text-xl font-extrabold">Защита кузова</h3><p class="mt-3 min-h-[72px] text-sm leading-6 text-white/50">Защитные составы для облегчения ухода и сохранения внешнего вида.</p><div class="mt-6 flex items-end justify-between"><div><span class="text-xs text-white/35">от</span><div class="text-2xl font-extrabold">14 900 ₽</div></div><button data-service="Защита кузова" data-open-modal class="grid h-11 w-11 place-items-center rounded-full border border-white/15 text-xl transition hover:border-volt-lime hover:bg-volt-lime hover:text-volt-black" aria-label="Записаться на защиту кузова">↗</button></div></div></article>
+        </div>
+        <p class="mt-5 text-xs text-white/30">* Цены демонстрационные и не являются публичной офертой. Уточните прайс перед публикацией.</p>
+      </div>
+    </section>
+
+    <!-- Holiday offer -->
+    <section class="relative overflow-hidden py-20 sm:py-28">
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_50%,rgba(199,255,61,.13),transparent_48%)]"></div>
+      <div class="relative mx-auto max-w-7xl px-5 lg:px-8"><div class="relative overflow-hidden rounded-[2rem] border border-volt-lime/30 bg-[#141d17] p-8 shadow-neon sm:p-12 lg:p-16">
+        <div class="absolute -right-10 -top-20 select-none text-[230px] font-black leading-none text-white/[.025] sm:text-[340px]">V</div>
+        <div class="relative grid items-center gap-10 lg:grid-cols-[1fr_auto]"><div class="max-w-2xl"><div class="inline-flex items-center gap-2 rounded-full bg-volt-lime px-4 py-2 text-[10px] font-black uppercase tracking-[.2em] text-volt-black">✦ Предновогоднее предложение</div><h2 class="mt-7 text-4xl font-extrabold leading-[1.04] tracking-[-.045em] sm:text-6xl">ВСТРЕТЬ НОВЫЙ ГОД<br><span class="text-volt-lime">В ЧИСТОМ АВТО.</span></h2><p class="mt-6 max-w-xl text-sm leading-7 text-white/60 sm:text-base">Запишитесь на комплексный уход и получите специальную цену на пакет «Зимний блеск».</p><div class="mt-8 flex flex-wrap items-center gap-4"><button data-service="Пакет «Зимний блеск»" data-open-modal class="rounded-full bg-volt-lime px-8 py-4 text-xs font-black uppercase tracking-[.15em] text-volt-black transition hover:scale-[1.03] hover:shadow-neon">Забронировать предложение ↗</button><span class="text-xs text-white/40">По предварительной записи</span></div></div>
+          <div class="relative mx-auto flex h-52 w-52 flex-col items-center justify-center rounded-full border border-volt-lime/35 bg-volt-lime/5 text-center sm:h-64 sm:w-64"><span class="text-xs font-extrabold uppercase tracking-[.25em] text-volt-lime">Пакет</span><span class="mt-1 text-5xl font-black tracking-tighter sm:text-6xl">−20%</span><span class="mt-2 text-[10px] font-bold uppercase tracking-[.2em] text-white/55">«Зимний блеск»</span><span class="absolute inset-3 rounded-full border border-dashed border-volt-lime/20"></span></div>
+        </div><p class="relative mt-8 text-[11px] text-white/30">* Условия и размер скидки демонстрационные. Перед запуском замените их на фактическую акцию студии.</p>
+      </div></div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="bg-[#0d1310] py-20 sm:py-28"><div class="mx-auto max-w-7xl px-5 lg:px-8">
+      <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end"><div><p class="text-xs font-extrabold uppercase tracking-[.28em] text-volt-lime">03 / Впечатления</p><h2 class="mt-5 text-4xl font-extrabold tracking-[-.04em] sm:text-5xl">СЛОВА КЛИЕНТОВ<span class="text-volt-lime">.</span></h2></div><div class="text-sm text-white/45">Репутация складывается из деталей.</div></div>
+      <div class="mt-12 grid gap-5 md:grid-cols-3">
+        <article class="rounded-2xl border border-white/10 bg-volt-panel p-7"><div class="text-volt-lime">★★★★★</div><p class="mt-6 text-base leading-7 text-white/75">«Машину приняли по записи, заранее объяснили этапы и стоимость. После мойки кузов выглядит отлично».</p><div class="mt-8 flex items-center gap-3 border-t border-white/10 pt-5"><div class="grid h-10 w-10 place-items-center rounded-full bg-volt-lime/10 font-extrabold text-volt-lime">А</div><div><div class="text-sm font-bold">Александр</div><div class="text-xs text-white/35">Детейлинг-мойка</div></div></div></article>
+        <article class="rounded-2xl border border-white/10 bg-volt-panel p-7"><div class="text-volt-lime">★★★★★</div><p class="mt-6 text-base leading-7 text-white/75">«Понравилось внимательное отношение к салону. Всё обсудили до начала работ, результатом доволен».</p><div class="mt-8 flex items-center gap-3 border-t border-white/10 pt-5"><div class="grid h-10 w-10 place-items-center rounded-full bg-volt-lime/10 font-extrabold text-volt-lime">М</div><div><div class="text-sm font-bold">Максим</div><div class="text-xs text-white/35">Химчистка салона</div></div></div></article>
+        <article class="rounded-2xl border border-white/10 bg-volt-panel p-7"><div class="text-volt-lime">★★★★★</div><p class="mt-6 text-base leading-7 text-white/75">«Удобно записаться, спокойно объяснили варианты ухода за кузовом. Хороший сервис и приятная коммуникация».</p><div class="mt-8 flex items-center gap-3 border-t border-white/10 pt-5"><div class="grid h-10 w-10 place-items-center rounded-full bg-volt-lime/10 font-extrabold text-volt-lime">И</div><div><div class="text-sm font-bold">Илья</div><div class="text-xs text-white/35">Полировка кузова</div></div></div></article>
+      </div><p class="mt-5 text-xs text-white/30">* Отзывы — демонстрационные примеры. Замените их реальными отзывами клиентов.</p>
+    </div></section>
+
+    <!-- Contacts -->
+    <section id="contacts" class="relative py-20 sm:py-28"><div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-[.85fr_1.15fr] lg:px-8">
+      <div><p class="text-xs font-extrabold uppercase tracking-[.28em] text-volt-lime">04 / Контакты</p><h2 class="mt-5 text-4xl font-extrabold leading-tight tracking-[-.04em] sm:text-5xl">ЗАЕЗЖАЙ<br><span class="text-white/35">ЗА БЛЕСКОМ.</span></h2><p class="mt-6 max-w-md text-sm leading-7 text-white/50">Оставьте заявку — обсудим состояние автомобиля, подберём услугу и согласуем удобное время.</p>
+        <div class="mt-10 space-y-6">
+          <div class="flex gap-4"><div class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-volt-lime/10 text-xl text-volt-lime">⌖</div><div><div class="text-xs font-bold uppercase tracking-wider text-white/35">Адрес</div><div class="mt-1 font-bold">Краснодар, адрес уточняется</div></div></div>
+          <div class="flex gap-4"><div class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-volt-lime/10 text-xl text-volt-lime">☎</div><div><div class="text-xs font-bold uppercase tracking-wider text-white/35">Телефон</div><a href="tel:+79000000000" class="mt-1 block font-bold hover:text-volt-lime">+7 (900) 000-00-00</a></div></div>
+          <div class="flex gap-4"><div class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-volt-lime/10 text-xl text-volt-lime">◷</div><div><div class="text-xs font-bold uppercase tracking-wider text-white/35">Режим работы</div><div class="mt-1 font-bold">Ежедневно, 09:00–21:00</div></div></div>
+        </div><button data-open-modal class="mt-10 rounded-full bg-volt-lime px-8 py-4 text-xs font-black uppercase tracking-[.15em] text-volt-black transition hover:shadow-neon">Оставить заявку ↗</button>
+      </div>
+      <div class="relative min-h-[380px] overflow-hidden rounded-3xl border border-white/10 bg-volt-panel"><div class="absolute inset-0 opacity-25" style="background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:35px 35px"></div><div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(199,255,61,.12),transparent_55%)]"></div><div class="relative flex min-h-[380px] flex-col items-center justify-center p-8 text-center"><div class="relative grid h-20 w-20 place-items-center rounded-full border border-volt-lime/40 bg-volt-lime/10 text-3xl text-volt-lime shadow-neon">⌖<span class="absolute inset-[-13px] rounded-full border border-volt-lime/20"></span></div><div class="mt-8 text-xl font-extrabold">VOLT DETAIL</div><div class="mt-2 text-sm text-white/45">Краснодар · точка на карте будет добавлена</div><div class="mt-7 rounded-full border border-white/10 bg-black/25 px-5 py-3 text-xs text-white/50">Добавьте адрес и ссылку на карту перед публикацией</div></div></div>
+    </div></section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-[#070908] py-8"><div class="mx-auto flex max-w-7xl flex-col justify-between gap-5 px-5 text-xs text-white/35 sm:flex-row sm:items-center lg:px-8"><div class="font-extrabold tracking-[.2em] text-white/70">VOLT<span class="text-volt-lime">.</span> DETAIL</div><div>© <span id="year"></span> VOLT DETAIL. Все права защищены.</div><div>Демонстрационный сайт · Краснодар</div></div></footer>
+
+  <!-- Booking modal -->
+  <div id="bookingModal" class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center overflow-y-auto p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="relative my-auto w-full max-w-xl overflow-hidden rounded-3xl border border-white/10 bg-[#111916] shadow-2xl"><div class="absolute right-0 top-0 h-48 w-48 rounded-full bg-volt-lime/10 blur-[80px]"></div><div class="relative p-7 sm:p-10">
+      <button id="closeModal" class="absolute right-5 top-5 grid h-10 w-10 place-items-center rounded-full border border-white/10 text-xl text-white/60 transition hover:border-volt-lime hover:text-volt-lime" aria-label="Закрыть окно">×</button>
+      <p class="text-[10px] font-extrabold uppercase tracking-[.25em] text-volt-lime">VOLT DETAIL / BOOKING</p><h2 id="modalTitle" class="mt-4 pr-8 text-3xl font-extrabold tracking-tight">ЗАПИСЬ НА УХОД<span class="text-volt-lime">.</span></h2><p class="mt-3 text-sm leading-6 text-white/50">Оставьте контакты — мы уточним детали и подтвердим время.</p>
+      <form id="bookingForm" class="mt-8 space-y-4">
+        <div><label for="customerName" class="mb-2 block text-xs font-bold text-white/65">Ваше имя</label><input id="customerName" name="name" required minlength="2" autocomplete="name" placeholder="Например, Алексей" class="w-full rounded-xl border border-white/10 bg-black/30 px-4 py-4 text-sm text-white outline-none transition placeholder:text-white/25 focus:border-volt-lime"></div>
+        <div><label for="customerPhone" class="mb-2 block text-xs font-bold text-white/65">Номер телефона</label><input id="customerPhone" name="phone" required type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" class="w-full rounded-xl border border-white/10 bg-black/30 px-4 py-4 text-sm text-white outline-none transition placeholder:text-white/25 focus:border-volt-lime"></div>
+        <div class="grid gap-4 sm:grid-cols-2"><div><label for="serviceSelect" class="mb-2 block text-xs font-bold text-white/65">Услуга</label><select id="serviceSelect" name="service" class="w-full rounded-xl border border-white/10 bg-[#0b100d] px-4 py-4 text-sm text-white outline-none focus:border-volt-lime"><option>Детейлинг-мойка</option><option>Химчистка салона</option><option>Полировка кузова</option><option>Защита кузова</option><option>Пакет «Зимний блеск»</option><option>Нужна консультация</option></select></div><div><label for="preferredDate" class="mb-2 block text-xs font-bold text-white/65">Желаемая дата</label><input id="preferredDate" name="date" type="date" class="w-full rounded-xl border border-white/10 bg-[#0b100d] px-4 py-4 text-sm text-white outline-none focus:border-volt-lime"></div></div>
+        <label class="flex items-start gap-3 text-xs leading-5 text-white/45"><input required type="checkbox" class="mt-1 accent-[#c7ff3d]"> Согласен(на) на обработку персональных данных и обратную связь.</label>
+        <button type="submit" class="w-full rounded-full bg-volt-lime px-6 py-4 text-xs font-black uppercase tracking-[.17em] text-volt-black transition hover:shadow-neon">Отправить заявку ↗</button>
+        <p class="text-center text-[10px] leading-5 text-white/30">Демонстрационная форма: данные не отправляются на сервер. Для приёма реальных заявок подключите CRM, почту или мессенджер.</p>
+      </form>
+      <div id="formSuccess" class="hidden rounded-2xl border border-volt-lime/25 bg-volt-lime/5 p-6 text-center"><div class="mx-auto grid h-14 w-14 place-items-center rounded-full bg-volt-lime text-2xl font-black text-volt-black">✓</div><h3 class="mt-5 text-xl font-extrabold">Форма заполнена!</h3><p class="mt-2 text-sm leading-6 text-white/55">Это демо-режим: заявка не отправлена владельцу сайта. Подключите обработчик формы перед запуском.</p><button id="successClose" class="mt-6 rounded-full border border-white/15 px-6 py-3 text-xs font-bold uppercase tracking-wider transition hover:border-volt-lime hover:text-volt-lime">Понятно</button></div>
+    </div></div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('bookingModal');
+    const form = document.getElementById('bookingForm');
+    const formSuccess = document.getElementById('formSuccess');
+    const serviceSelect = document.getElementById('serviceSelect');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuButton = document.getElementById('menuButton');
+    const dateInput = document.getElementById('preferredDate');
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const now = new Date();
+    dateInput.min = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+
+    function openModal(service = '') {
+      if (service) {
+        const option = [...serviceSelect.options].find(item => item.text === service);
+        serviceSelect.value = option ? option.value : 'Нужна консультация';
+      }
+      form.classList.remove('hidden');
+      formSuccess.classList.add('hidden');
+      modal.classList.remove('hidden'); modal.classList.add('flex');
+      document.body.classList.add('no-scroll');
+      setTimeout(() => document.getElementById('customerName').focus(), 80);
+    }
+    function closeModal() {
+      modal.classList.add('hidden'); modal.classList.remove('flex');
+      document.body.classList.remove('no-scroll');
+    }
+    document.querySelectorAll('[data-open-modal]').forEach(button => button.addEventListener('click', () => {
+      openModal(button.dataset.service || ''); mobileMenu.classList.add('hidden'); menuButton.setAttribute('aria-expanded', 'false');
+    }));
+    document.getElementById('closeModal').addEventListener('click', closeModal);
+    document.getElementById('successClose').addEventListener('click', closeModal);
+    modal.addEventListener('click', event => { if (event.target === modal) closeModal(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape' && !modal.classList.contains('hidden')) closeModal(); });
+    menuButton.addEventListener('click', () => {
+      const opened = mobileMenu.classList.toggle('hidden') === false;
+      menuButton.setAttribute('aria-expanded', String(opened));
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { mobileMenu.classList.add('hidden'); menuButton.setAttribute('aria-expanded', 'false'); }));
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+      form.classList.add('hidden'); formSuccess.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
