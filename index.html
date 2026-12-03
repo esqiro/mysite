@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Хвойный двор — живые ёлки в Краснодаре с доставкой</title>
+  <meta name="description" content="Живые и искусственные ёлки в Краснодаре. Доставка за 2 часа, установка, украшение и вывоз после праздников. Запись на доставку онлайн." />
+  <meta name="theme-color" content="#0c2b22" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pine: { 950: "#071611", 900: "#0c2b22", 800: "#134233", 700: "#1c5c46", 600: "#2a7a5c" },
+            gold: { 300: "#f0dd9a", 400: "#e4c56a", 500: "#d4a437", 600: "#b8862c" },
+            cream: "#f6f1e7",
+            berry: "#8f2d3a"
+          },
+          fontFamily: {
+            display: ["Cormorant Garamond", "Georgia", "serif"],
+            sans: ["Manrope", "Segoe UI", "sans-serif"]
+          },
+          boxShadow: {
+            card: "0 18px 50px -24px rgba(12, 43, 34, 0.45)"
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Manrope, "Segoe UI", sans-serif; }
+    .snowflake {
+      position: absolute;
+      top: -12px;
+      color: rgba(255, 255, 255, 0.75);
+      animation: fall linear infinite;
+      pointer-events: none;
+      user-select: none;
+    }
+    @keyframes fall {
+      0% { transform: translateY(-10px) rotate(0deg); opacity: 0; }
+      10% { opacity: 1; }
+      100% { transform: translateY(110vh) rotate(240deg); opacity: 0.2; }
+    }
+    .modal-panel { animation: rise 0.35s ease; }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(18px) scale(0.98); }
+      to { opacity: 1; transform: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .snowflake, .modal-panel { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-cream text-pine-950 antialiased">
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-pine-950/95 text-cream backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
+      <a href="#top" class="flex items-center gap-3">
+        <span class="grid h-10 w-10 place-items-center rounded-full border border-gold-400/70 text-lg text-gold-300" aria-hidden="true">❄</span>
+        <span>
+          <span class="block font-display text-2xl leading-none">Хвойный двор</span>
+          <span class="text-[11px] uppercase tracking-[0.22em] text-gold-300/80">Краснодар</span>
+        </span>
+      </a>
+      <nav class="hidden items-center gap-6 text-sm text-cream/80 md:flex" aria-label="Разделы">
+        <a class="hover:text-gold-300" href="#prices">Цены</a>
+        <a class="hover:text-gold-300" href="#reviews">Отзывы</a>
+        <a class="hover:text-gold-300" href="#promo">Акция</a>
+        <a class="hover:text-gold-300" href="#contacts">Контакты</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a class="hidden text-sm text-gold-300 sm:inline" href="tel:+79184502310">+7 (918) 450-23-10</a>
+        <button type="button" data-open-modal class="rounded-full bg-gold-500 px-4 py-2 text-sm font-semibold text-pine-950 hover:bg-gold-400">Записаться</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="relative overflow-hidden bg-pine-950 text-cream">
+      <div class="pointer-events-none absolute inset-0" aria-hidden="true" id="snow"></div>
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 md:grid-cols-2 md:py-24">
+        <div>
+          <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-gold-400/40 bg-white/5 px-3 py-1 text-xs uppercase tracking-[0.18em] text-gold-300">Сезон 2026 · доставка по городу</p>
+          <h1 class="font-display text-5xl leading-[0.95] text-cream md:text-7xl">Живая ёлка у двери, пока в городе ещё нет очередей</h1>
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-cream/80">Пихта Нордмана и русская ель со склада в Краснодаре. Привезём за 2 часа, поставим в крестовину и после праздников заберём. Хвоя не сыпется на ковёр в первый же вечер.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <button type="button" data-open-modal class="rounded-full bg-gold-500 px-6 py-3 text-base font-semibold text-pine-950 hover:bg-gold-400">Записаться на доставку</button>
+            <a href="#prices" class="rounded-full border border-cream/30 px-6 py-3 text-base text-cream hover:border-gold-300 hover:text-gold-300">Смотреть цены</a>
+          </div>
+          <dl class="mt-10 grid grid-cols-3 gap-4 border-t border-white/10 pt-6 text-sm">
+            <div><dt class="text-cream/50">На рынке</dt><dd class="mt-1 font-display text-3xl text-gold-300">12 лет</dd></div>
+            <div><dt class="text-cream/50">Семей</dt><dd class="mt-1 font-display text-3xl text-gold-300">4 800</dd></div>
+            <div><dt class="text-cream/50">По городу</dt><dd class="mt-1 font-display text-3xl text-gold-300">2 часа</dd></div>
+          </dl>
+        </div>
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1400&q=80" alt="Живая новогодняя ёлка с тёплыми гирляндами" class="aspect-[4/5] w-full rounded-[2rem] object-cover shadow-card" />
+          <div class="absolute -bottom-5 left-5 right-5 rounded-2xl bg-cream p-4 text-pine-950 shadow-card md:left-auto md:right-6 md:w-72">
+            <p class="text-xs uppercase tracking-[0.16em] text-pine-700">Сегодня на складе</p>
+            <p class="mt-1 font-display text-3xl leading-none">Пихта 1,5–2,2 м</p>
+            <p class="mt-2 text-sm text-pine-800/80">Срез свежий, доставка в Юбилейный, Фестивальный и центр до 21:00.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prices" class="mx-auto max-w-6xl px-4 py-20">
+      <div class="max-w-2xl">
+        <p class="text-sm uppercase tracking-[0.2em] text-gold-600">Услуги и цены</p>
+        <h2 class="mt-2 font-display text-5xl text-pine-900">Ёлка, установка и декор — одной заявкой</h2>
+        <p class="mt-4 text-pine-800/80">Цены за дерево указаны от нижнего размера. Точную высоту и цену подтвердим по телефону после заявки, без доплаты «на месте».</p>
+      </div>
+      <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <article class="flex flex-col rounded-3xl bg-white p-6 shadow-card">
+          <p class="text-xs uppercase tracking-[0.16em] text-gold-600">Хит сезона</p>
+          <h3 class="mt-2 font-display text-3xl">Пихта Нордмана</h3>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-pine-800/80">Плотная хвоя, почти не осыпается. Высота 1,25–2,5 м, свежий срез, сетка в подарок.</p>
+          <p class="mt-5 font-display text-4xl text-pine-900">от 4 900 ₽</p>
+          <button type="button" data-open-modal data-service="Пихта Нордмана" class="mt-5 rounded-full bg-pine-900 px-4 py-2.5 text-sm font-semibold text-cream hover:bg-pine-800">Выбрать</button>
+        </article>
+        <article class="flex flex-col rounded-3xl bg-white p-6 shadow-card">
+          <p class="text-xs uppercase tracking-[0.16em] text-gold-600">Классика</p>
+          <h3 class="mt-2 font-display text-3xl">Ель русская</h3>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-pine-800/80">Запах леса и честный силуэт. 1,2–2 м. Хороший выбор, если нужна живая ёлка без переплаты.</p>
+          <p class="mt-5 font-display text-4xl text-pine-900">от 2 400 ₽</p>
+          <button type="button" data-open-modal data-service="Ель русская" class="mt-5 rounded-full bg-pine-900 px-4 py-2.5 text-sm font-semibold text-cream hover:bg-pine-800">Выбрать</button>
+        </article>
+        <article class="flex flex-col rounded-3xl bg-white p-6 shadow-card">
+          <p class="text-xs uppercase tracking-[0.16em] text-gold-600">На несколько лет</p>
+          <h3 class="mt-2 font-display text-3xl">Искусственная премиум</h3>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-pine-800/80">Литая хвоя, 1,8–2,4 м. Собирается за 20 минут, хранится в чехле. Можно забрать самовывозом.</p>
+          <p class="mt-5 font-display text-4xl text-pine-900">от 9 900 ₽</p>
+          <button type="button" data-open-modal data-service="Искусственная премиум" class="mt-5 rounded-full bg-pine-900 px-4 py-2.5 text-sm font-semibold text-cream hover:bg-pine-800">Выбрать</button>
+        </article>
+        <article class="flex flex-col rounded-3xl bg-white p-6 shadow-card">
+          <p class="text-xs uppercase tracking-[0.16em] text-gold-600">По городу</p>
+          <h3 class="mt-2 font-display text-3xl">Доставка и установка</h3>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-pine-800/80">Поднимем на этаж, поставим в крестовину или кадку, подметём хвою. В пределах КАД — в тот же день.</p>
+          <p class="mt-5 font-display text-4xl text-pine-900">от 690 ₽</p>
+          <button type="button" data-open-modal data-service="Доставка и установка" class="mt-5 rounded-full bg-pine-900 px-4 py-2.5 text-sm font-semibold text-cream hover:bg-pine-800">Выбрать</button>
+        </article>
+        <article class="flex flex-col rounded-3xl bg-white p-6 shadow-card">
+          <p class="text-xs uppercase tracking-[0.16em] text-gold-600">Под ключ</p>
+          <h3 class="mt-2 font-display text-3xl">Украшение ёлки</h3>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-pine-800/80">Гирлянда, шары и верхушка в одной гамме. Приедем с декором или используем ваши игрушки.</p>
+          <p class="mt-5 font-display text-4xl text-pine-900">от 5 500 ₽</p>
+          <button type="button" data-open-modal data-service="Украшение ёлки" class="mt-5 rounded-full bg-pine-900 px-4 py-2.5 text-sm font-semibold text-cream hover:bg-pine-800">Выбрать</button>
+        </article>
+        <article class="flex flex-col rounded-3xl bg-white p-6 shadow-card">
+          <p class="text-xs uppercase tracking-[0.16em] text-gold-600">После праздников</p>
+          <h3 class="mt-2 font-display text-3xl">Вывоз ёлки</h3>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-pine-800/80">Заберём дерево 10–20 января. Не нужно тащить его к контейнеру и сыпать хвоей подъезд.</p>
+          <p class="mt-5 font-display text-4xl text-pine-900">990 ₽</p>
+          <button type="button" data-open-modal data-service="Вывоз ёлки" class="mt-5 rounded-full bg-pine-900 px-4 py-2.5 text-sm font-semibold text-cream hover:bg-pine-800">Выбрать</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="reviews" class="bg-white py-20">
+      <div class="mx-auto max-w-6xl px-4">
+        <p class="text-sm uppercase tracking-[0.2em] text-gold-600">Отзывы</p>
+        <h2 class="mt-2 font-display text-5xl text-pine-900">Краснодар уже ставит наши ёлки</h2>
+        <div class="mt-10 grid gap-5 md:grid-cols-3">
+          <figure class="rounded-3xl bg-cream p-6">
+            <p class="text-gold-600" aria-label="Оценка 5 из 5">★★★★★</p>
+            <blockquote class="mt-3 text-pine-900">«Пихту 1,8 м привезли в Юбилейный за полтора часа. Пахнет лесом, иголок на полу почти нет. Установили сами, крестовину оставили.»</blockquote>
+            <figcaption class="mt-5 text-sm text-pine-800/70">Марина К. · Юбилейный микрорайон</figcaption>
+          </figure>
+          <figure class="rounded-3xl bg-cream p-6">
+            <p class="text-gold-600" aria-label="Оценка 5 из 5">★★★★★</p>
+            <blockquote class="mt-3 text-pine-900">«Заказывали украшение в офис на Красной. Собрали за вечер, гирлянда тёплая, без дешёвого блеска. Счёт и чек прислали сразу.»</blockquote>
+            <figcaption class="mt-5 text-sm text-pine-800/70">Игорь С. · центр</figcaption>
+          </figure>
+          <figure class="rounded-3xl bg-cream p-6">
+            <p class="text-gold-600" aria-label="Оценка 5 из 5">★★★★★</p>
+            <blockquote class="mt-3 text-pine-900">«В прошлом году брали русскую ель в Фестивальный, в январе забрали без напоминаний. В этом году записались заранее — слот уже есть.»</blockquote>
+            <figcaption class="mt-5 text-sm text-pine-800/70">Алина и Павел · Фестивальный</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="promo" class="mx-auto max-w-6xl px-4 py-20">
+      <div class="overflow-hidden rounded-[2rem] bg-berry text-cream md:grid md:grid-cols-5">
+        <div class="p-8 md:col-span-3 md:p-12">
+          <p class="text-xs uppercase tracking-[0.22em] text-gold-300">Предновогодняя акция до 25 декабря</p>
+          <h2 class="mt-3 font-display text-5xl leading-none md:text-6xl">−20% на пихту и бесплатная установка</h2>
+          <p class="mt-5 max-w-xl text-cream/85">При заказе пихты Нордмана от 1,5 м установка и крестовина — в подарок. Доставка по Краснодару бесплатно, если сумма заказа от 8 000 ₽. Мест на 20–24 декабря остаётся мало: слоты закрываем по мере записи.</p>
+          <ul class="mt-6 space-y-2 text-sm text-cream/90">
+            <li>Скидка считается от цены на сайте, без «звёздочек».</li>
+            <li>Акция на живые пихты, пока есть срез на складе.</li>
+            <li>Вывоз в январе можно добавить сразу в заявку.</li>
+          </ul>
+          <button type="button" data-open-modal data-service="Акция: пихта −20%" class="mt-8 rounded-full bg-gold-500 px-6 py-3 font-semibold text-pine-950 hover:bg-gold-400">Забрать скидку</button>
+        </div>
+        <div class="relative min-h-64 md:col-span-2">
+          <img src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=900&q=80" alt="Украшенная ёлка в гостиной" class="h-full w-full object-cover" />
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="bg-pine-900 py-20 text-cream">
+      <div class="mx-auto grid max-w-6xl gap-10 px-4 md:grid-cols-2">
+        <div>
+          <p class="text-sm uppercase tracking-[0.2em] text-gold-300">Контакты</p>
+          <h2 class="mt-2 font-display text-5xl">Склад на Северной, доставка по всему городу</h2>
+          <ul class="mt-8 space-y-4 text-cream/85">
+            <li><span class="block text-xs uppercase tracking-[0.16em] text-gold-300">Адрес</span>Краснодар, ул. Северная, 410. Самовывоз ежедневно с 9:00 до 21:00.</li>
+            <li><span class="block text-xs uppercase tracking-[0.16em] text-gold-300">Телефон</span><a class="text-xl text-cream hover:text-gold-300" href="tel:+79184502310">+7 (918) 450-23-10</a></li>
+            <li><span class="block text-xs uppercase tracking-[0.16em] text-gold-300">Почта</span><a class="hover:text-gold-300" href="mailto:zakaz@hvoyny-dvor.ru">zakaz@hvoyny-dvor.ru</a></li>
+            <li><span class="block text-xs uppercase tracking-[0.16em] text-gold-300">Районы</span>Центр, Фестивальный, Юбилейный, Прикубанский, Карасунский, ГМР и ближайшие станицы.</li>
+          </ul>
+          <a class="mt-8 inline-flex rounded-full border border-gold-400/50 px-5 py-2.5 text-sm text-gold-300 hover:bg-white/5" href="https://yandex.ru/maps/?text=Краснодар%20улица%20Северная%20410" target="_blank" rel="noopener noreferrer">Открыть на Яндекс Картах</a>
+        </div>
+        <div class="rounded-[2rem] bg-cream p-8 text-pine-950">
+          <h3 class="font-display text-4xl">Оставьте телефон — перезвоним за 10 минут</h3>
+          <p class="mt-3 text-sm text-pine-800/80">В рабочее время с 9:00 до 21:00. Ночью заявка уйдёт в очередь на утро.</p>
+          <button type="button" data-open-modal class="mt-6 w-full rounded-full bg-pine-900 px-5 py-3 font-semibold text-cream hover:bg-pine-800">Открыть заявку</button>
+          <p class="mt-4 text-xs text-pine-800/60">Нажимая кнопку, вы открываете форму. Номер нужен только чтобы подтвердить высоту ёлки и адрес.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-pine-950 px-4 py-8 text-sm text-cream/60">
+    <div class="mx-auto flex max-w-6xl flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+      <p>© 2026 Хвойный двор, Краснодар</p>
+      <p>Живые ёлки, доставка и вывоз после Нового года</p>
+    </div>
+  </footer>
+
+  <div class="fixed inset-x-0 bottom-0 z-30 border-t border-white/10 bg-pine-950/95 p-3 backdrop-blur md:hidden">
+    <button type="button" data-open-modal class="w-full rounded-full bg-gold-500 py-3 font-semibold text-pine-950">Записаться на доставку</button>
+  </div>
+
+  <div id="modal" class="fixed inset-0 z-50 hidden items-end justify-center bg-pine-950/70 p-4 sm:items-center" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-[1.75rem] bg-cream p-6 text-pine-950 shadow-card sm:p-8">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <p class="text-xs uppercase tracking-[0.18em] text-gold-600">Заявка</p>
+          <h2 id="modal-title" class="font-display text-4xl leading-none">Записать ёлку</h2>
+        </div>
+        <button type="button" id="modal-close" class="grid h-10 w-10 place-items-center rounded-full border border-pine-900/15 text-xl" aria-label="Закрыть">×</button>
+      </div>
+
+      <form id="lead-form" class="mt-6 space-y-4" novalidate>
+        <label class="block text-sm font-medium">Имя
+          <input id="lead-name" name="name" required autocomplete="name" class="mt-1 w-full rounded-2xl border border-pine-900/15 bg-white px-4 py-3 outline-none ring-gold-500 focus:ring-2" placeholder="Как к вам обращаться" />
+        </label>
+        <label class="block text-sm font-medium">Телефон
+          <input id="lead-phone" name="phone" required inputmode="tel" autocomplete="tel" class="mt-1 w-full rounded-2xl border border-pine-900/15 bg-white px-4 py-3 outline-none ring-gold-500 focus:ring-2" placeholder="+7 (___) ___-__-__" />
+        </label>
+        <label class="block text-sm font-medium">Услуга
+          <select id="lead-service" name="service" class="mt-1 w-full rounded-2xl border border-pine-900/15 bg-white px-4 py-3 outline-none ring-gold-500 focus:ring-2">
+            <option>Пихта Нордмана</option>
+            <option>Ель русская</option>
+            <option>Искусственная премиум</option>
+            <option>Доставка и установка</option>
+            <option>Украшение ёлки</option>
+            <option>Вывоз ёлки</option>
+            <option>Акция: пихта −20%</option>
+          </select>
+        </label>
+        <label class="block text-sm font-medium">Район
+          <select name="district" class="mt-1 w-full rounded-2xl border border-pine-900/15 bg-white px-4 py-3 outline-none ring-gold-500 focus:ring-2">
+            <option>Центр</option>
+            <option>Фестивальный</option>
+            <option>Юбилейный</option>
+            <option>Прикубанский</option>
+            <option>Карасунский</option>
+            <option>Западный обход / ГМР</option>
+            <option>За городом</option>
+          </select>
+        </label>
+        <label class="block text-sm font-medium">Комментарий
+          <textarea name="comment" rows="3" class="mt-1 w-full rounded-2xl border border-pine-900/15 bg-white px-4 py-3 outline-none ring-gold-500 focus:ring-2" placeholder="Высота, дата, этаж"></textarea>
+        </label>
+        <p id="form-error" class="hidden text-sm text-berry" role="alert"></p>
+        <button type="submit" class="w-full rounded-full bg-gold-500 py-3 font-semibold text-pine-950 hover:bg-gold-400">Отправить заявку</button>
+        <p class="text-xs text-pine-800/60">Демо-форма: заявка сохранится в этом браузере и не уйдёт на сервер. Для боевого сайта подключите почту или CRM.</p>
+      </form>
+
+      <div id="form-success" class="mt-6 hidden">
+        <p class="font-display text-4xl text-pine-900">Заявка принята</p>
+        <p class="mt-3 text-pine-800/80">Мы сохранили её на этом устройстве. В рабочем магазине здесь был бы звонок в течение 10 минут — с 9:00 до 21:00.</p>
+        <button type="button" id="success-close" class="mt-6 rounded-full bg-pine-900 px-5 py-3 text-sm font-semibold text-cream">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const snow = document.getElementById("snow");
+    for (let i = 0; i < 18; i += 1) {
+      const flake = document.createElement("span");
+      flake.className = "snowflake";
+      flake.textContent = "•";
+      flake.style.left = Math.random() * 100 + "%";
+      flake.style.fontSize = 8 + Math.random() * 10 + "px";
+      flake.style.animationDuration = 8 + Math.random() * 10 + "s";
+      flake.style.animationDelay = -Math.random() * 12 + "s";
+      snow.appendChild(flake);
+    }
+
+    const modal = document.getElementById("modal");
+    const form = document.getElementById("lead-form");
+    const success = document.getElementById("form-success");
+    const error = document.getElementById("form-error");
+    const serviceSelect = document.getElementById("lead-service");
+    const nameInput = document.getElementById("lead-name");
+    const phoneInput = document.getElementById("lead-phone");
+    let lastFocus = null;
+
+    function openModal(service) {
+      lastFocus = document.activeElement;
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.classList.add("overflow-hidden");
+      form.classList.remove("hidden");
+      success.classList.add("hidden");
+      error.classList.add("hidden");
+      if (service) serviceSelect.value = service;
+      nameInput.focus();
+    }
+
+    function closeModal() {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.classList.remove("overflow-hidden");
+      if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+    }
+
+    document.querySelectorAll("[data-open-modal]").forEach((button) => {
+      button.addEventListener("click", () => openModal(button.dataset.service || ""));
+    });
+    document.getElementById("modal-close").addEventListener("click", closeModal);
+    document.getElementById("success-close").addEventListener("click", closeModal);
+    modal.addEventListener("click", (event) => {
+      if (event.target === modal) closeModal();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !modal.classList.contains("hidden")) closeModal();
+    });
+
+    phoneInput.addEventListener("input", () => {
+      let digits = phoneInput.value.replace(/\D/g, "");
+      if (digits.startsWith("8")) digits = "7" + digits.slice(1);
+      if (!digits.startsWith("7")) digits = "7" + digits;
+      digits = digits.slice(0, 11);
+      const parts = [digits.slice(1, 4), digits.slice(4, 7), digits.slice(7, 9), digits.slice(9, 11)];
+      let formatted = "+7";
+      if (parts[0]) formatted += " (" + parts[0];
+      if (parts[0] && parts[0].length === 3) formatted += ")";
+      if (parts[1]) formatted += " " + parts[1];
+      if (parts[2]) formatted += "-" + parts[2];
+      if (parts[3]) formatted += "-" + parts[3];
+      phoneInput.value = formatted;
+    });
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+      const digits = (data.phone || "").replace(/\D/g, "");
+      if (!data.name || data.name.trim().length < 2) {
+        error.textContent = "Напишите имя — так менеджер поймёт, к кому обращаться.";
+        error.classList.remove("hidden");
+        return;
+      }
+      if (digits.length !== 11) {
+        error.textContent = "Нужен телефон в формате +7 и ещё 10 цифр.";
+        error.classList.remove("hidden");
+        return;
+      }
+      error.classList.add("hidden");
+      const leads = JSON.parse(localStorage.getItem("hvoyny-leads") || "[]");
+      leads.push({ ...data, createdAt: new Date().toISOString() });
+      localStorage.setItem("hvoyny-leads", JSON.stringify(leads));
+      form.reset();
+      form.classList.add("hidden");
+      success.classList.remove("hidden");
+    });
+  </script>
+</body>
+</html>
